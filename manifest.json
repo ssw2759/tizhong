@@ -1,0 +1,32 @@
+{
+    "@platforms": ["android", "iPhone", "iPad"],
+    "id": "com.weighttracker.app",
+    "name": "体重记录",
+    "version": {
+        "name": "1.0.0",
+        "code": 100
+    },
+    "description": "记录每一天的体重变化",
+    "icons": {
+        "72": "icon.png"
+    },
+    "launch_path": "index.html",
+    "developer": {
+        "name": "Developer",
+        "url": "WAI-0.jpg"
+    },
+    "permissions": {
+        "Storage": {
+            "description": "本地存储数据"
+        }
+    },
+    "plus": {
+        "splashscreen": {
+            "autoclose": true,
+            "waiting": true
+        },
+        "statusbar": {
+            "immersed": false
+        }
+    }
+}
